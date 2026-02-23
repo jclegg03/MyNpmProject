@@ -25,6 +25,13 @@ You can see there is now a package.json file. This contains some information abo
 
 We will update that later to be more useful. This is a great time to set up a [GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories) for the project since we will want to use a feature GitHub provides later.
 
-You should add a README.md to your project that describes it. Here is mine:
+You should add a README.md to your project that describes it. This will show up both on GitHub and also on the Here is mine:
 ![readme](readme.png)
 
+## Lets write some code
+Ok, now we want to write some useful code. Since everyone needs to know fibonacci numbers, lets write that. 
+
+> This code is really ineffecient. This is on purpose and will be dealt with later. [!Note]
+
+## Setting up an account to publish your amazing project
+You will need an account on npmjs to publish your code. Go to [https://www.npmjs.com/signup](https://www.npmjs.com/signup) to create an account.
