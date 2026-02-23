@@ -54,9 +54,11 @@ You will need an account on npmjs to publish your code. Go to [npmjs](https://ww
 You will also need to enable 2-Factor Authentication.
 Click your account photo in the top right.
 ![account photo](2FA1.png)
+
 Click Account with the gear icon.
-![Select Account](2FA2.png)
+<!-- ![Select Account](2FA2.png) -->
 Click setup 2FA in the Two-Factor Authentication section. Mine is different because I already have it set up.
+
 >[!IMPORTANT]
 > You will get some recovery keys. It is super important that you save those in a place you won't lose them or forget where they are. They are the only thing that can let you back into your account should you lose your 2FA method.
 
