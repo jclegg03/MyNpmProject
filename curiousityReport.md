@@ -44,6 +44,8 @@ function fibonacci(n) {
         return fibonacci(n - 1) + fibonacci(n - 2);
     }
 }
+
+module.exports = fibonacci;
 ```
 
 ## Setting up an account to publish your amazing project
