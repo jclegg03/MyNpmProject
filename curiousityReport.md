@@ -2,7 +2,7 @@
 ## What is NPM?
 NPM is used to manage dependencies in a JavaScript project. To beigin using NPM, you must first [download](https://nodejs.org/en/download) NodeJS.
 
-It is also used to publish your code to allow others to use your code in their own projects. It will handle transitive dependencies and also inform users of vulnerabilities you report. More on that later.
+It is also used to publish your code to allow others to use your code in their own projects. It will handle transitive dependencies and also inform users of vulnerabilities you report. More on that after future research.
 
 ## Making a project
 
@@ -83,3 +83,25 @@ npm error A complete log of this run can be found in: /Users/jay/.npm/_logs/2026
 ```
 
 Now you can see your package at npmjs.com/myNpmPackage. Mine is [here](https://www.npmjs.com/package/jays-super-awesome-fibonacci).
+
+## Using the package
+Now anyone in the world can use your code! To test this, go create a new project.
+
+Once you are in your new project's directory run:
+
+```sh
+npm init -y
+npm install jays-super-awesome-fibonacci
+```
+
+Replace `jays-super-awesome-fibonacci` with your own package's name.
+
+Now make another `index.js` file with the following code:
+```js
+const fib = require('jays-super-awesome-fibonacci');
+console.log(fib(3));
+```
+
+Then in the terminal run `node index.js`. 2 will be printed out to the console!
+
+Congragulations! You just made, published, and used your first node package! What will you make next? Will you make the next hot web framework?
