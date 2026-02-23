@@ -2,6 +2,10 @@
 ## What is NPM?
 NPM is used to manage dependencies in a JavaScript project. To beigin using NPM, you must first [download](https://nodejs.org/en/download) NodeJS.
 
+It is also used to publish your code to allow others to use your code in their own projects. It will handle transitive dependencies and also inform users of vulnerabilities you report. More on that later.
+
+## Making a project
+
 After you have installed NodeJS, you can create your first project.
 
 ```sh
@@ -14,3 +18,13 @@ npm init -y
 ```
 
 Now open the project in your code editor of choice. Here is what the file structure should look like:
+![beginning](beginning.png)
+
+You can see there is now a package.json file. This contains some information about your project. Since we used the -y parameter earlier, it will look like this:
+![initial package](initialPackage.png)
+
+We will update that later to be more useful. This is a great time to set up a [GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories) for the project since we will want to use a feature GitHub provides later.
+
+You should add a README.md to your project that describes it. Here is mine:
+![readme](readme.png)
+
