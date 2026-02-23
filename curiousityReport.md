@@ -29,10 +29,22 @@ You should add a README.md to your project that describes it. This will show up 
 ![readme](readme.png)
 
 ## Lets write some code
-Ok, now we want to write some useful code. Since everyone needs to know fibonacci numbers, lets write that. 
+Ok, now we want to write some useful code. Since everyone needs to know fibonacci numbers, lets write that. Create an `index.js` file.
 
 >[!NOTE]
 > This code is really ineffecient. This is on purpose and will be dealt with later. 
+
+```js
+function fibonacci(n) {
+    if (n <= 0) {
+        return 0;
+    } else if (n === 1) {
+        return 1;
+    } else {
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+}
+```
 
 ## Setting up an account to publish your amazing project
 You will need an account on npmjs to publish your code. Go to [https://www.npmjs.com/signup](https://www.npmjs.com/signup) to create an account.
