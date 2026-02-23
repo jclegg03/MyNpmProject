@@ -31,7 +31,8 @@ You should add a README.md to your project that describes it. This will show up 
 ## Lets write some code
 Ok, now we want to write some useful code. Since everyone needs to know fibonacci numbers, lets write that. 
 
-> This code is really ineffecient. This is on purpose and will be dealt with later. [!Note]
+>[!NOTE]
+> This code is really ineffecient. This is on purpose and will be dealt with later. 
 
 ## Setting up an account to publish your amazing project
 You will need an account on npmjs to publish your code. Go to [https://www.npmjs.com/signup](https://www.npmjs.com/signup) to create an account.
