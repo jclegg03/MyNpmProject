@@ -69,4 +69,17 @@ npm login
 
 Follow the instructions. This should open up a page in your browser and direct you on how to login.
 
-Then run npm publish!
+Then run `npm publish`!
+
+If you get an error like the following after attempting to publish, you probably didn't pick a unique package name.
+
+```
+npm error code E403
+npm error 403 403 Forbidden - PUT https://registry.npmjs.org/react - You do not have permission to publish "react". Are you logged in as the correct user?
+npm error 403 In most cases, you or one of your dependencies are requesting
+npm error 403 a package version that is forbidden by your security policy, or
+npm error 403 on a server you do not have access to.
+npm error A complete log of this run can be found in: /Users/jay/.npm/_logs/2026-02-23T22_37_53_430Z-debug-0.log
+```
+
+Now you can see your package at npmjs.com/myNpmPackage. Mine is [here](https://www.npmjs.com/package/jays-super-awesome-fibonacci).
