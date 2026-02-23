@@ -6,7 +6,7 @@ It is also used to publish your code to allow others to use your code in their o
 
 ## Making a project
 
-After you have installed NodeJS, you can create your first project.
+After you have installed NodeJS, you can create your first project. Replace myNpmProject with a name that is unique and is also url-safe. For example mine is `jays-super-awesome-fibonacci`. When making something you plan on having other people use, it should be a decriptive name.
 
 ```sh
 mkdir myNpmProject && cd myNpmProject
@@ -49,4 +49,24 @@ module.exports = fibonacci;
 ```
 
 ## Setting up an account to publish your amazing project
-You will need an account on npmjs to publish your code. Go to [https://www.npmjs.com/signup](https://www.npmjs.com/signup) to create an account.
+You will need an account on npmjs to publish your code. Go to [npmjs](https://www.npmjs.com/signup) to create an account.
+
+You will also need to enable 2-Factor Authentication.
+Click your account photo in the top right.
+![account photo](2FA1.png)
+Click Account with the gear icon.
+![Select Account](2FA2.png)
+Click setup 2FA in the Two-Factor Authentication section. Mine is different because I already have it set up.
+>[!IMPORTANT]
+> You will get some recovery keys. It is super important that you save those in a place you won't lose them or forget where they are. They are the only thing that can let you back into your account should you lose your 2FA method.
+
+![account page](2FA3.png)
+
+Once you have done that, open the terminal and run:
+```sh
+npm login
+```
+
+Follow the instructions. This should open up a page in your browser and direct you on how to login.
+
+Then run npm publish!
